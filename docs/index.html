@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A11y EAA Guard — WCAG 2.2 AA, EAA &amp; ADA Title II HTML Auditor</title>
+  <meta name="description" content="100% client-side WCAG 2.2 AA, European Accessibility Act (EAA), and US ADA Title II static HTML accessibility auditor.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge">WCAG 2.2 AA · EU EAA &amp; US ADA Title II · 100% Client-Side</div>
+      <h1>A11y EAA Guard</h1>
+      <p class="subtitle">Audit static HTML against 8 high-impact WCAG 2.2 AA, European Accessibility Act, and ADA Title II rules directly in your browser — no overlay widgets, no server uploads.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/OnTechnologyCo/a11y-eaa-guard/releases/tag/v1.0.0" target="_blank" rel="noopener">Download CLI v1.0.0</a>
+        <a class="btn secondary" href="https://github.com/OnTechnologyCo/a11y-eaa-guard" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="toolbar">
+        <h2>Interactive WCAG 2.2 HTML Auditor</h2>
+        <div class="btn-group">
+          <button id="loadInaccessibleBtn" class="btn small" type="button">Load Inaccessible Sample</button>
+          <button id="loadAccessibleBtn" class="btn small" type="button">Load Accessible HTML Sample</button>
+          <label class="btn small file-label">
+            Open Local .html
+            <input id="fileInput" type="file" accept=".html,.htm,text/html">
+          </label>
+        </div>
+      </div>
+
+      <label for="htmlInput" class="sr-only">HTML Source Input</label>
+      <textarea id="htmlInput" rows="12" spellcheck="false" placeholder="Paste HTML source here..."></textarea>
+
+      <div class="run-row">
+        <button id="auditBtn" class="btn primary" type="button">Run WCAG 2.2 Audit</button>
+        <span id="metaBadge" class="meta-pill">Standard: WCAG 2.2 AA / EAA / ADA Title II</span>
+      </div>
+
+      <div id="scoreBanner" class="score-banner" role="status" aria-live="polite"></div>
+      <ul id="findingsList" class="findings-list"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>MIT Licensed · Built by <a href="https://github.com/OnTechnologyCo" target="_blank" rel="noopener">OnTechnologyCo</a> · Zero telemetry, zero server uploads.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
